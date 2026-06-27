@@ -1,0 +1,27 @@
+{
+  "name": "message-queue-introduction",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "consumer": "node consumer.js",
+    "publisher": "node publisher.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/firmansyw30/message-queue-introduction.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/firmansyw30/message-queue-introduction/issues"
+  },
+  "homepage": "https://github.com/firmansyw30/message-queue-introduction#readme",
+  "dependencies": {
+    "amqplib": "^2.0.1",
+    "dotenv": "^17.4.2"
+  }
+}
